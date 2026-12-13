@@ -1,6 +1,6 @@
 # Prefix-Monoid Excision (PME)
 
-Reference implementation and Lean 4 proofs for *Prefix-Monoid Excision: Division-Free Context Removal in Singular State Space Models* (Anton Shuravin, 2026). Contact: [@RealAntonShur](https://x.com/RealAntonShur).
+Reference implementation, Lean 4 proofs, and paper ([PDF](PME_Shuravin_2026.pdf)) for *Prefix-Monoid Excision: Division-Free Context Removal in Singular State Space Models* (Anton Shuravin, 2026). Contact: [@RealAntonShur](https://x.com/RealAntonShur).
 
 ## What this solves
 
@@ -55,6 +55,7 @@ Theorem 2 covers single-layer counterfactual recovery; multi-layer forcing resid
 
 ## Files
 
+- `PME_Shuravin_2026.pdf`: preprint PDF (10 pages).
 - `AffineExcision.lean`: standalone Lean 4 proofs (zero external dependencies).
 - `pme.py`: NumPy reference (`OperatorAlgebra`, `wy_chunk_operator`, `GatedDeltaAlgebra`, `Mamba3ComplexAlgebra`, `PMETree`).
 - `tests/test_pme.py`: rational WY check, singular/subnormal/NaN excision, Mamba-3 boundary ablation, random-access leaf update, Table 1 and $2 \times 2$ trace.
